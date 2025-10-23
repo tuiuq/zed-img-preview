@@ -4,3 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+zed_extension_api = "0.1.0"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif"] }
+
+[lib]
+create-type = ["cdylib"]
